@@ -1,0 +1,36 @@
+Copyright (c) 2026 K. Mushininga, A. El Hamidi, B. Denis de Senneville,
+M. L. Hbid.
+
+This work — the analysis code contained in this archive — is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided that you give appropriate credit, provide a link to the
+licence, and indicate if changes were made.
+
+The full legal code of the licence is available at:
+
+    https://creativecommons.org/licenses/by/4.0/legalcode
+
+A human-readable summary is available at:
+
+    https://creativecommons.org/licenses/by/4.0/
+
+SUGGESTED ATTRIBUTION
+
+    Analysis code for "Medical image tracking with uncertainty estimation: a
+    Bayesian-enhanced Triplet-proper orthogonal decomposition framework" by K. Mushininga, A. El Hamidi, B. Denis de Senneville and
+    M. L. Hbid, used under CC BY 4.0.
+
+SEPARATE DATA LICENCE
+
+This licence covers the code in this archive only. The TrackRAD2025 cine-MRI
+dataset (doi:10.57967/hf/4539) is not included in this archive and is
+distributed under its own, separate licence terms.
+
+NO WARRANTY
+
+The code is provided "as is", without warranty of any kind, express or implied.
+It is research software intended for reproducing the analyses reported in the
+associated manuscript. It is not a medical device and must not be used for
+clinical decision-making.

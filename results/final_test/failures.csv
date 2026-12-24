@@ -1,0 +1,45 @@
+case_id,error,trace
+A_018,RuntimeError('No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.'),"Traceback (most recent call last):
+  File ""/kaggle/working/trackrad_final_test.py"", line 286, in run_patients
+    try: run_patient(c, *a, **k)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_final_test.py"", line 249, in run_patient
+    if alpha is None: alpha = tro.select_alpha(fr[0], ref, fr, split, cache, cfg)[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_target_regularized_of.py"", line 1391, in select_alpha
+    raise RuntimeError(
+RuntimeError: No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.
+"
+B_002,RuntimeError('No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.'),"Traceback (most recent call last):
+  File ""/kaggle/working/trackrad_final_test.py"", line 286, in run_patients
+    try: run_patient(c, *a, **k)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_final_test.py"", line 249, in run_patient
+    if alpha is None: alpha = tro.select_alpha(fr[0], ref, fr, split, cache, cfg)[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_target_regularized_of.py"", line 1391, in select_alpha
+    raise RuntimeError(
+RuntimeError: No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.
+"
+B_024,RuntimeError('No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.'),"Traceback (most recent call last):
+  File ""/kaggle/working/trackrad_final_test.py"", line 286, in run_patients
+    try: run_patient(c, *a, **k)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_final_test.py"", line 249, in run_patient
+    if alpha is None: alpha = tro.select_alpha(fr[0], ref, fr, split, cache, cfg)[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_target_regularized_of.py"", line 1391, in select_alpha
+    raise RuntimeError(
+RuntimeError: No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.
+"
+C_024,RuntimeError('No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.'),"Traceback (most recent call last):
+  File ""/kaggle/working/trackrad_final_test.py"", line 286, in run_patients
+    try: run_patient(c, *a, **k)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_final_test.py"", line 249, in run_patient
+    if alpha is None: alpha = tro.select_alpha(fr[0], ref, fr, split, cache, cfg)[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/kaggle/working/trackrad_target_regularized_of.py"", line 1391, in select_alpha
+    raise RuntimeError(
+RuntimeError: No Horn-Schunck alpha passed both the known-translation and real fit-image deformation-regularity gates. Inspect alpha_selection.csv and Jacobian diagnostics before continuing.
+"

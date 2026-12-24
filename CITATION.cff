@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software archive and the associated article."
+title: "Analysis code and results for Bayesian-enhanced Triplet-POD medical image tracking with uncertainty estimation"
+abstract: >-
+  Analysis code reproducing the experiments reported in "Medical image tracking with
+  uncertainty estimation: a Bayesian-enhanced Triplet-proper orthogonal
+  decomposition framework". Includes the target-preserving Horn-Schunck front end, the
+  weighted kinematic Triplet-POD representation, coefficient-space Kalman filtering,
+  truncation-aware displacement uncertainty, the calibration-referenced innovation
+  diagnostic, the TrackRAD2025 development-case and cohort protocols, and the synthetic
+  dense-DVF phantom coverage experiments.
+type: software
+version: "1.0.0"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+keywords:
+  - reduced-order modelling
+  - proper orthogonal decomposition
+  - uncertainty quantification
+  - Kalman filter
+  - calibration
+  - optical flow
+  - motion tracking
+  - cine-MRI
+  - MRI-guided radiotherapy
+authors:
+  - family-names: "Mushininga"
+    given-names: "Keith"
+    affiliation: "The UM6P Vanguard Center, University Mohammed VI Polytechnic (UM6P), Rabat, Morocco"
+    email: "keith.mushininga@um6p.ma"
+  - family-names: "El Hamidi"
+    given-names: "Abdallah"
+    affiliation: "CNRS Scientific Department INSIS, La Rochelle Universite, La Rochelle, France"
+  - family-names: "Denis de Senneville"
+    given-names: "Baudouin"
+    affiliation: "Mathematical Institute of Bordeaux, Universite de Bordeaux, Bordeaux, France"
+  - family-names: "Hbid"
+    given-names: "Moulay Lhassan"
+    affiliation: "The UM6P Vanguard Center, University Mohammed VI Polytechnic (UM6P), Rabat, Morocco"
+references:
+  - type: article
+    title: "Medical image tracking with uncertainty estimation: a Bayesian-enhanced Triplet-proper orthogonal decomposition framework"
+    authors:
+      - family-names: "Mushininga"
+        given-names: "Keith"
+      - family-names: "El Hamidi"
+        given-names: "Abdallah"
+      - family-names: "Denis de Senneville"
+        given-names: "Baudouin"
+      - family-names: "Hbid"
+        given-names: "Moulay Lhassan"
+    year: 2026
+  - type: data
+    title: "TrackRAD2025: real-time tumor tracking in cine-MRI for MRI-guided radiotherapy - a benchmark dataset"
+    authors:
+      - family-names: "Wang"
+        given-names: "Y."
+    year: 2025
+    doi: "10.57967/hf/4539"
+    notes: "Input data; not redistributed in this archive and covered by its own licence."

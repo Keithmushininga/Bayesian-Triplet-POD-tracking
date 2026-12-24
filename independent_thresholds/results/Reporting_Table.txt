@@ -1,0 +1,44 @@
+K=12, 30 event-free threshold-calibration seeds and 30 independent evaluation seeds
+Each number is a seed-level event-window alarm fraction, not pixel or frame count.
+Methods: D, DV, DA, DVA. Categories: in_basis, out_of_span, mixed.
+
+NIS
+in_basis
+  D   event hit  26.7% | clean matching-window false alarm  20.0% | frame FPR   8.0%
+  DV  event hit  76.7% | clean matching-window false alarm   0.0% | frame FPR   4.3%
+  DA  event hit  93.3% | clean matching-window false alarm  16.7% | frame FPR   8.2%
+  DVA event hit  93.3% | clean matching-window false alarm   0.0% | frame FPR   5.6%
+out_of_span
+  D   event hit  20.0% | clean matching-window false alarm  20.0% | frame FPR   8.0%
+  DV  event hit   0.0% | clean matching-window false alarm   0.0% | frame FPR   4.3%
+  DA  event hit  16.7% | clean matching-window false alarm  16.7% | frame FPR   8.2%
+  DVA event hit   0.0% | clean matching-window false alarm   0.0% | frame FPR   5.6%
+mixed
+  D   event hit  20.0% | clean matching-window false alarm  20.0% | frame FPR   8.0%
+  DV  event hit  50.0% | clean matching-window false alarm   0.0% | frame FPR   4.3%
+  DA  event hit  80.0% | clean matching-window false alarm  16.7% | frame FPR   8.2%
+  DVA event hit  70.0% | clean matching-window false alarm   0.0% | frame FPR   5.6%
+RESID
+in_basis
+  D   event hit   3.3% | clean matching-window false alarm   3.3% | frame FPR   5.9%
+  DV  event hit  13.3% | clean matching-window false alarm   6.7% | frame FPR   6.5%
+  DA  event hit  33.3% | clean matching-window false alarm   3.3% | frame FPR   6.0%
+  DVA event hit  53.3% | clean matching-window false alarm  13.3% | frame FPR   4.8%
+out_of_span
+  D   event hit 100.0% | clean matching-window false alarm   3.3% | frame FPR   5.9%
+  DV  event hit 100.0% | clean matching-window false alarm   6.7% | frame FPR   6.5%
+  DA  event hit 100.0% | clean matching-window false alarm   3.3% | frame FPR   6.0%
+  DVA event hit  83.3% | clean matching-window false alarm  13.3% | frame FPR   4.8%
+mixed
+  D   event hit 100.0% | clean matching-window false alarm   3.3% | frame FPR   5.9%
+  DV  event hit  40.0% | clean matching-window false alarm   6.7% | frame FPR   6.5%
+  DA  event hit  60.0% | clean matching-window false alarm   3.3% | frame FPR   6.0%
+  DVA event hit  43.3% | clean matching-window false alarm  13.3% | frame FPR   4.8%
+
+In-basis event-induced one-step RMSE increase (displacement units):
+  D   0.00448
+  DV  0.00533
+  DA  0.00869
+  DVA 0.00777
+
+These event-window thresholds were calibrated on the same predesignated time window of clean synthetic sequences; they are NOT a validated sliding-window online detector.

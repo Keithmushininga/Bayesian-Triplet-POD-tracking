@@ -1,0 +1,25 @@
+{
+  "version": "final-test-B-1.2 (2026-12-22)",
+  "settings": {
+    "sor_iterations": 1500,
+    "sor_omega": 1.98,
+    "sor_tol": 1e-05,
+    "agree_mm": 5.0,
+    "template_margin_px": 6,
+    "template_search_px": 20,
+    "init_taper_per_mm_shift": 2.0,
+    "gross_error_mm": 5.0
+  },
+  "patients": "every eligible TrackRAD2025 patient except A_001 and the 24 originally preselected ones; each run once; failures reported, not replaced",
+  "frames": "held-out frames with a non-empty manual contour",
+  "test": "two-sided Wilcoxon signed-rank on patient values, alpha 0.05; bootstrap 95% CI of the mean change",
+  "primary": "patient mean centroid distance: Enriched with cross-checked front end - Enriched with current front end",
+  "secondary (Holm)": [
+    "patient mean Dice: same comparison",
+    "centroid distance, cross-checked front end: Enriched - Classical",
+    "centroid distance, cross-checked front end: Bayesian - Enriched",
+    "centroid distance, cross-checked front end: Enriched - motion field without POD",
+    "centroid distance, Enriched: cross-checked - converged flow alone (does template matching add anything to a properly solved flow?)"
+  ],
+  "exploratory": "everything else, including template matching alone, D/DV/DA/DVA with and without the filter, innovation and uncertainty against error, choices made when the two shifts disagree, design A (tumour shift restored) and the surrounding motion"
+}

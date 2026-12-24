@@ -1,0 +1,17 @@
+# Recorded environment for the reported results (Python 3.12.13; the phantom
+# notebook was additionally run under Python 3.13). CPU-only NumPy/SciPy;
+# no GPU was used. Pinned versions reproduce the reported runs; the code does
+# not otherwise depend on these exact versions.
+
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.3.3
+SimpleITK==2.5.5
+matplotlib
+pillow
+opencv-python-headless
+jupyterlab
+ipython
+
+# scikit-image==0.25.2 was present in the recorded execution environment but is
+# not imported by any module or notebook in this archive.
